@@ -2,7 +2,7 @@ For building, use *Visual Studio Community 2019*.
 
 All binaries are 32 bit, because the game is 32 bit and also the free version of the Detours library cant do 64 bit. However, everything runs fine on a 64 bit system.
 
-Development happens on the `dev` branch, beta versions get build from the `beta` branch and release builds from the `master` braanch.
+Development happens on the `dev` branch, beta versions get built from the `beta` branch and release versions from the `master` branch.
 
 First of all, copy `setup.bat.example` to `setup.bat` and adjust the paths to your environment. You might want to add `Il2CppInspector` to your PATH.
 
