@@ -1,5 +1,5 @@
 Who has to install this mod?
- - Everyone client in the lobby.
+ - Every client in the lobby.
 
 Does this work on mobile (Android / iOS)?
  - No. It might however be possible to implement a similar hooking mechanism on rooted / jailbroken devices. This would require a mobile Mumble client which is capable of the Mumble Link API. When all baseline features are implemented, I might look into this. When Among Us eventually becomes open source software, this change of course becomes triveal. Android progress is tracked [here](https://github.com/StarGate01/AmongUs-Mumble/issues/8).
