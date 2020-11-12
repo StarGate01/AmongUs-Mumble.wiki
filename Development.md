@@ -32,4 +32,4 @@ Prefer C++11 & stdlib features over legacy C, do not use C-like string handling 
  - Hooks/Trampolines: `OriginalName_Hook` and `OriginalName_Trampoline`
  - Deobfuscated classes/structs: `ClassName`
  - Deobfuscated class members: `ClassName_MemberName`
- - Deobfucated enums/-entries: `ClassName_EnumName__Enum` and `ClassName_EnumName__Enum_EntryName`
+ - Deobfuscated enums/-entries: `ClassName_EnumName__Enum` and `ClassName_EnumName__Enum_EntryName`
