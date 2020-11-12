@@ -13,3 +13,15 @@ Why are you releasing this codebase? Hackers will use it to ruin the game!
  
 Somebody could just turn up the sliders in Mumble and listen to the whole map!
  - Yes. This tool is intended to be used by a group of friends who all play fair. A fix for this is tracked [here](https://github.com/StarGate01/AmongUs-Mumble/issues/9)
+
+Common Problems Checklist:
+- Are you running the correct game version for your download? ***Check again*** (Top-left of the main menu).
+- It does NOT work on mobile (as of the time of writing).
+- Does everyone who you are playing with have it installed?
+- Did you enable `Link v1.2` under Configure > Settings > Plugins?
+- Did you enable `Link to Game and Transmit Position` under Configure > Settings > Plugins?
+- Did you enable `Positional Audio` under Configure > Settings > Audio Output?
+- Did you put `winhttp.dll` in the same folder as `Among Us.exe`?
+- Make sure you didn't rename `winhtpp.dll` - It needs to be called EXACTLY that.
+- Are you in the same mumble channel and same lobby/game as who you're testing with?
+- Do you have your mumble location set correctly in the config file?
