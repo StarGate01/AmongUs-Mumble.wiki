@@ -22,6 +22,6 @@ Common Problems Checklist:
 - Did you enable `Link to Game and Transmit Position` under Configure > Settings > Plugins?
 - Did you enable `Positional Audio` under Configure > Settings > Audio Output?
 - Did you put `winhttp.dll` in the same folder as `Among Us.exe`?
-- Make sure you didn't rename `winhtpp.dll` - It needs to be called EXACTLY that.
+- Make sure you didn't rename `winhttp.dll` - It needs to be called EXACTLY that.
 - Are you in the same mumble channel and same lobby/game as who you're testing with?
 - Do you have your mumble location set correctly in the config file?
