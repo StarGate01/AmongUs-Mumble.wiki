@@ -21,3 +21,11 @@ If you want to build for a specific version of the game (each build uses differe
 A post-build task ist defined in Visual Studio, which calls the file `vmupload.bat`. This script copies the compiled DLL to the Steam game installation directory, and pushes it to a few test VMs if you enabled this in `setup.bat`.
 
 For testing, I recommend setting up a private game server using https://github.com/Impostor/Impostor or https://github.com/roobscoob/NodePolus.
+
+## Coding Style Guide
+
+Prefer C++11 & stdlib features over legacy C, do not use C-like string handling except if required by external APIs. Use the following naming scheme:
+ - Functions: `CamelCase`
+ - Variables: `lowerCamelCase`
+ - Classes/Structs: `CamelCase`
+ - Enums/Defines: `SCREAMING_CAMEL`
