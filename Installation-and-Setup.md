@@ -14,3 +14,7 @@ In Mumble, the proximity audio options have to be enabled and configured beforeh
  - Set `Audio Output -> Positional Audio -> Minimum Volume` to 0% (lowest setting)
  
 Then run the game and observe the output of the console window (if you run the game in full screen, you might want to tab out or switch to windowed mode). Ensure that the mumble binary path is correct. Mumble should notify when the game connects.
+
+Other Notes & Tips:
+- To uninstall, just delete/move `winhttp.dll`.
+- Delete `winhttp.dll` from your downloads, to prevent some weird issues when installing things from your downloads.
