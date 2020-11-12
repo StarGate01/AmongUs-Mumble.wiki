@@ -17,4 +17,4 @@ Then run the game and observe the output of the console window (if you run the g
 
 Other Notes & Tips:
 - To uninstall, just delete/move `winhttp.dll`.
-- Delete `winhttp.dll` from your downloads, to prevent some weird issues when installing things from your downloads.
+- Delete `winhttp.dll` from your downloads, to prevent some weird issues when installing things from your downloads. This should be fixed from version 1.0.0.5 onwards.
