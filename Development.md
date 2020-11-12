@@ -12,7 +12,7 @@ Please note that no decompiled source code of the game is provided, instead you 
 
 The `dynamic_analysis.py` script can be used to generate tracing code in order to isolate specific obfuscated functions during runtime.
 
-## Build options
+## Build Options
 
 If you want to build for a specific version of the game (each build uses different obfuscated names), append the preprocessor macro `GAME_VERSION` in the project configuration like this: `GAME_VERSION=20209220`. See the README for version numbers.
 
