@@ -24,7 +24,7 @@ For testing, I recommend setting up a private game server using https://github.c
 
 ## Coding Style Guide
 
-Prefer C++11 & stdlib features over legacy C, do not use C-like string handling except if required by external APIs. Use the following naming scheme:
+Prefer C++11 & stdlib features over legacy C, do not use C-like string handling except if required by external APIs. Use `nullptr` instead of `NULL`. Use the following naming scheme:
  - Files containing classes/structs: `ClassName.cpp` / `StructName.h`
  - Other files: `other-file.h`
  - Functions: `CamelCase`
