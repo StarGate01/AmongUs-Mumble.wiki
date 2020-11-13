@@ -2,7 +2,34 @@ Download the latest compatible release from https://github.com/StarGate01/AmongU
 
 If you don't have the `Visual C++ Redistributable for Visual Studio 2015` installed, get it from https://www.microsoft.com/en-us/download/details.aspx?id=48145 . Choose the x86 version, even if your PC is 64 bit.
 
-Install Mumble (Tested: Version 1.3.3) if you have not already: https://www.mumble.info/downloads/ . If the path Mumble was installed to is not `C:\Program Files\Mumble\mumble.exe` (if you installed the 64 bit version), you have to specify it by editing the Steam launch options of Among Us, for example like this: `-m "C:\Program Files (x86)\Mumble\mumble.exe"` if you installed the 32 bit version on a 64 bit system.
+ If the path Mumble was installed to is not `C:\Program Files\Mumble\mumble.exe` (if you installed the 64 bit version), you have to specify it by editing the Steam launch options of Among Us, for example like this: `-m "C:\Program Files (x86)\Mumble\mumble.exe"` if you installed the 32 bit version on a 64 bit system. Or you can change it in the configuration file.
+
+## Mod configuration
+
+Use the generated file `ProximityConfig.ini` for configuration. The default state is this:
+
+```
+; AmongUs-Mumble
+
+; Mumble executable path
+mumble="C:\Program Files\Mumble\mumble.exe"
+
+; Disable logging to the console
+no-log-console=false
+
+; Disable logging to a file
+no-log-file=false
+
+; Path to the log file
+log-file-path="ProximityLog.txt"
+
+; Log verbosity
+log-verbosity=3
+```
+
+## Mumble configuration
+
+Install Mumble (Tested: Version 1.3.3) if you have not already: https://www.mumble.info/downloads/ .
 
 In Mumble, the proximity audio options have to be enabled and configured beforehand:
  - Run `Configure -> Audio Wizard` and configure your Headset
@@ -17,4 +44,3 @@ Then run the game and observe the output of the console window (if you run the g
 
 Other Notes & Tips:
 - To uninstall, just delete/move `winhttp.dll`.
-- Delete `winhttp.dll` from your downloads, to prevent some weird issues when installing things from your downloads. This should be fixed from version 1.0.0.5 onwards.
