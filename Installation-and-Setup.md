@@ -25,6 +25,9 @@ log-file-path="ProximityLog.txt"
 
 ; Log verbosity
 log-verbosity=3
+
+; Enable directional audio
+directional-audio=false
 ```
 
 ## Mumble configuration
