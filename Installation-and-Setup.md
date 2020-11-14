@@ -1,10 +1,50 @@
+# Installation
+
 Download the latest compatible release from https://github.com/StarGate01/AmongUs-Mumble/releases/ , or build it yourself. Drop the `winhttp.dll` file into the same directory as the `Among Us.exe` program (see [this explanation](https://github.com/StarGate01/AmongUs-Mumble/issues/1#issuecomment-723373278) if you are confused). 
+
+## Windows
+
+Install the game using Steam.
 
 If you don't have the `Visual C++ Redistributable for Visual Studio 2015` installed, get it from https://www.microsoft.com/en-us/download/details.aspx?id=48145 . Choose the x86 version, even if your PC is 64 bit.
 
- If the path Mumble was installed to is not `C:\Program Files\Mumble\mumble.exe` (if you installed the 64 bit version), you have to specify it by editing the Steam launch options of Among Us, for example like this: `-m "C:\Program Files (x86)\Mumble\mumble.exe"` if you installed the 32 bit version on a 64 bit system. Or you can change it in the configuration file.
+If the path Mumble was installed to is not `C:\Program Files\Mumble\mumble.exe` (if you installed the 64 bit version), you have to specify it by editing the configuration file.
 
-## Mod configuration
+You can also change the Steam launch options of Among Us, for example like this: `-m "C:\Program Files (x86)\Mumble\mumble.exe"` if you installed the 32 bit version on a 64 bit system.
+
+## Linux
+
+*Please note that Linux support is under heavy development and not yet finished, progress is tracked [here](https://github.com/StarGate01/AmongUs-Mumble/issues/4). The only branch we currently test is `wine`, so you have to compile that yourself.*
+
+Install Steam and enable "Steam Play" for all titles. We use Steam Play (`Proton 5.13-2`) as compatibility layer. Then install the game using Steam.
+
+Install some requirements using your package manager:
+ - `libpng12` (Might not be needed depending on your distribution)
+ - `winetricks`
+
+Update the library cache:
+```
+$ sudo ldconfig
+```
+
+Install Protontricks from https://github.com/Matoking/protontricks, choose the installation method according to your distribution.
+
+Install the VC Redistributable into the emulation layer of the game:
+```
+$ protontricks 945360 vcrun2015
+```
+
+Start the WINE configuration tool:
+```
+$ protontricks 945360 winecfg
+```
+
+Add to the `Libraries->DLL overrides` section:
+ - `winhttp`
+ - `ucrtbase`
+ - `api-ms-win-crt-convert-l1-1-0`
+
+# Mod configuration
 
 Use the generated file `ProximityConfig.ini` for configuration. The default state is this:
 
@@ -30,7 +70,7 @@ log-verbosity=3
 directional-audio=false
 ```
 
-## Mumble configuration
+# Mumble configuration
 
 Install Mumble (Tested: Version 1.3.3) if you have not already: https://www.mumble.info/downloads/ .
 
@@ -45,5 +85,5 @@ In Mumble, the proximity audio options have to be enabled and configured beforeh
  
 Then run the game and observe the output of the console window (if you run the game in full screen, you might want to tab out or switch to windowed mode). Ensure that the mumble binary path is correct. Mumble should notify when the game connects.
 
-Other Notes & Tips:
+### Other Notes & Tips:
 - To uninstall, just delete/move `winhttp.dll`.
