@@ -35,3 +35,10 @@ Prefer C++11 & stdlib features over legacy C, do not use C-like string handling 
  - Deobfuscated classes/structs: `ClassName`
  - Deobfuscated class members: `ClassName_MemberName`
  - Deobfuscated enums/-entries: `ClassName_EnumName__Enum` and `ClassName_EnumName__Enum_EntryName`
+
+## Deobfuscation tips
+
+- Look for unobfuscated enum entry named or function names
+- Use the `dynamic_analysis.py` script for runtime observation
+- Hook multiple functions and look at the stacktrace
+- Attach the debugger and explorer memory
