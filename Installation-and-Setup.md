@@ -68,6 +68,12 @@ log-verbosity=3
 
 ; Enable directional audio
 directional-audio=false
+
+; Set ghost voice mode
+; 0 = Purgatory
+; 1 = Spectate
+; 2 = Haunt
+ghost-voice-mode=0
 ```
 
 # Mumble configuration
