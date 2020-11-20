@@ -10,7 +10,7 @@ If you don't have the `Visual C++ Redistributable for Visual Studio 2015` instal
 
 If the path Mumble was installed to is not `C:\Program Files\Mumble\mumble.exe` (if you installed the 64 bit version), you have to specify it by editing the configuration file.
 
-You can also change the Steam launch options of Among Us, for example like this: `-m "C:\Program Files (x86)\Mumble\mumble.exe"` if you installed the 32 bit version on a 64 bit system.
+You can also change the Steam launch options of Among Us, for example like this: `--mumble="C:\Program Files (x86)\Mumble\mumble.exe"` if you installed the 32 bit version on a 64 bit system.
 
 ## Linux
 
@@ -75,6 +75,8 @@ directional-audio=false
 ; 2 = Haunt
 ghost-voice-mode=0
 ```
+
+Every configuration optuion can also be set via the command line, using the syntax `--config-option-name=value`.
 
 # Mumble configuration
 
