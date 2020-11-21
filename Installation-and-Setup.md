@@ -60,6 +60,9 @@ no-log-console=false
 ; Disable logging to a file
 no-log-file=false
 
+; Disable the configuration button overlay
+no-overlay=false
+
 ; Path to the log file
 log-file-path="ProximityLog.txt"
 
