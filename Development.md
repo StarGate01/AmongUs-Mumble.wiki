@@ -8,7 +8,11 @@ Development happens on the `dev` branch, beta versions get built from the `beta`
 
 Please note that no decompiled source code of the game is provided, instead you must decompile your own copy of the game.
 
-First of all, copy `setup.bat.example` to `setup.bat` and adjust the paths to your environment. Then, install https://github.com/djkaty/Il2CppInspector and https://github.com/glmcdona/Process-Dump (http://split-code.com/processdump.html) and add both to your `PATH` or change `setup.bat`. Launch the game, and then run `decompile.bat`. 
+First of all, copy `setup.bat.example` to `setup.bat` and adjust the paths to your environment. Then, install https://github.com/djkaty/Il2CppInspector and https://github.com/glmcdona/Process-Dump (http://split-code.com/processdump.html) and add both to your `PATH` or change `setup.bat`. Launch the game, and then run `decompile.bat`.
+
+If `Il2CppInspector` fails to launch, delete everything in `AppData\Local\Temp\.net`.
+
+You can use the `AUMDeobfuscator` tool for automatic deobfuscation.
 
 The `dynamic_analysis.py` script can be used to generate tracing code in order to isolate specific obfuscated functions during runtime.
 
