@@ -4,11 +4,11 @@ All binaries are 32 bit, because the game is 32 bit and also the free version of
 
 Development happens on the `dev` branch, beta versions get built from the `beta` branch and release versions from the `master` branch.
 
-## Tools
+## Deobfuscation
 
-First of all, copy `setup.bat.example` to `setup.bat` and adjust the paths to your environment. You might want to add `Il2CppInspector` to your PATH.
+Please note that no decompiled source code of the game is provided, instead you must decompile your own copy of the game.
 
-Please note that no decompiled source code of the game is provided, instead you must download `Il2CppInspector` and then run `decompile.bat`. This will decompile your own copy of the game.
+First of all, copy `setup.bat.example` to `setup.bat` and adjust the paths to your environment. You might want to add `Il2CppInspector` to your PATH. Then, install https://github.com/djkaty/Il2CppInspector and https://github.com/glmcdona/Process-Dump (http://split-code.com/processdump.html) and add both to your `PATH`. Then run `decompile.bat`. 
 
 The `dynamic_analysis.py` script can be used to generate tracing code in order to isolate specific obfuscated functions during runtime.
 
