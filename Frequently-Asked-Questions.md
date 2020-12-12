@@ -17,10 +17,13 @@ Why are you releasing this codebase? Hackers will use it to ruin the game!
 Somebody could just turn up the sliders in Mumble and listen to the whole map!
  - Yes. This tool is intended to be used by a group of friends who all play fair. A fix for this is tracked [here](https://github.com/StarGate01/AmongUs-Mumble/issues/9)
 
+How do I make my own mumble server?
+ - Look into murmur: https://wiki.mumble.info/wiki/Running_Murmur. We are willing to step you through the process or answer any questions you may have.
+
 Common Problems Checklist:
 - Are you running the correct game version for your download? ***Check again*** (Top-left of the main menu).
 - It does NOT work on mobile (as of the time of writing).
-- Does everyone who you are playing with have it installed?
+- Does everyone you are playing with have it installed?
 - Did you enable `Link v1.2` under Configure > Settings > Plugins?
 - Did you enable `Link to Game and Transmit Position` under Configure > Settings > Plugins?
 - Did you enable `Positional Audio` under Configure > Settings > Audio Output?
