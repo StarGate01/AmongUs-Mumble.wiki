@@ -44,6 +44,14 @@ Add to the `Libraries->DLL overrides` section:
  - `ucrtbase`
  - `api-ms-win-crt-convert-l1-1-0`
 
+Configure the mod using the `ProximityConfig.ini` file:
+```
+mumble="/usr/bin/mumble"
+wine-uid=1000
+```
+Adjust the values to match your `$ which mumble` and `$ id -u`.
+
+
 # Mod configuration
 
 Use the generated file `ProximityConfig.ini` for configuration. The default state is this:
