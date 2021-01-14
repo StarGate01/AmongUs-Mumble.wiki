@@ -49,6 +49,7 @@ Add to the `Libraries->DLL overrides` section:
 
 Configure the mod using the `ProximityConfig.ini` file:
 ```
+no-directx=true
 mumble="/usr/bin/mumble"
 wine-uid=1000
 ```
@@ -56,7 +57,7 @@ Adjust the values to match your `$ which mumble` and `$ id -u`. We also recommen
 
 ### Known Linux-specific issues
 
- - The overlay does not work because the DirectX hooks fail when using the OpenGL-based WinedD3D. DXVK / Vulkan support is being evaluated.
+ - The overlay does not work because the DirectX hooks fail when using the OpenGL-based WinedD3D (we recommend setting `no-directx=true`). DXVK / Vulkan support is being evaluated.
  - In Proton 5.0, printing to the console does not work due to a bug in Wine: https://bugs.winehq.org/show_bug.cgi?id=22216 . Use a more recent version of Proton or don't use the console.
  - Minimizing or maximizing the console window crashes the game.
 
@@ -80,6 +81,9 @@ no-log-file=false
 
 ; Disable the configuration button overlay
 no-overlay=false
+
+; Disable the overlay DirectX hooks
+no-directx=false
 
 ; Path to the log file
 log-file-path="ProximityLog.txt"
