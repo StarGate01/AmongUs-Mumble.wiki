@@ -16,7 +16,9 @@ You can also change the Steam launch options of Among Us, for example like this:
 
 *Please note that Linux support is under heavy development and not yet finished, progress is tracked [here](https://github.com/StarGate01/AmongUs-Mumble/issues/4). The only branch we currently test is `wine`, so you have to compile that yourself.*
 
-Install Steam and enable "Steam Play" for all titles. We use Steam Play (`Proton 5.13-2`) as compatibility layer. Then install the game using Steam.
+Install Steam and enable "Steam Play" for all titles. We use Steam Play (`Proton 5.0`) as compatibility layer. Please note that starting with Proton 5.13, the Steam Linux Runtime is enabled. This sandbox prevents any RPC calls to Mumble. To work around this issue (until Valve fixes it), either use Proton 5.0 or use a tool like https://github.com/frostworx/steamtinkerlaunch to disable the SLR.
+
+Then install the game using Steam.
 
 Install some requirements using your package manager:
  - `libpng12` (Might not be needed depending on your distribution)
