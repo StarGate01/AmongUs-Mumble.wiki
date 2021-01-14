@@ -14,11 +14,12 @@ You can also change the Steam launch options of Among Us, for example like this:
 
 ## Linux
 
-*Please note that Linux support is under heavy development and not yet finished, progress is tracked [here](https://github.com/StarGate01/AmongUs-Mumble/issues/4). The only branch we currently test is `wine`, so you have to compile that yourself.*
+*Please note that Linux support is still in development, and some features might be missing. Progress is tracked [here](https://github.com/StarGate01/AmongUs-Mumble/issues/4).*
 
-Install Steam and enable "Steam Play" for all titles. We use Steam Play (`Proton 5.0`) as compatibility layer. Please note that starting with Proton 5.13, the Steam Linux Runtime is enabled. This sandbox prevents any RPC calls to Mumble. To work around this issue (until Valve fixes it), either use Proton 5.0 or use a tool like https://github.com/frostworx/steamtinkerlaunch to disable the SLR.
+Install Steam and enable "Steam Play" for all titles. We use Steam Play (Proton 5.0) as compatibility layer. Please note that starting with Proton 5.13, the Steam Linux Runtime is enabled. This sandbox prevents any RPC calls to Mumble. To work around this issue (until Valve fixes it), either use Proton 5.0 or use a tool like https://github.com/frostworx/steamtinkerlaunch to disable the SLR.
 
-Then install the game using Steam.
+Then install the game using Steam. Depending on your GPU (Vulkan support), you might have to set these launch options for the game:
+ - `PROTON_NO_ESYNC=1 PROTON_USE_WINED3D=1 %command%`
 
 Install some requirements using your package manager:
  - `libpng12` (Might not be needed depending on your distribution)
@@ -51,8 +52,15 @@ Configure the mod using the `ProximityConfig.ini` file:
 mumble="/usr/bin/mumble"
 wine-uid=1000
 ```
-Adjust the values to match your `$ which mumble` and `$ id -u`.
+Adjust the values to match your `$ which mumble` and `$ id -u`. We also recommend setting `no-log-console=true`, because the Wine console tends to be unstable.
 
+### Known Linux-specific issues
+
+ - The overlay does not work because the DirectX hooks fail when using the OpenGL-based WinedD3D. DXVK / Vulkan support is being evaluated.
+ - In Proton 5.0, printing to the console does not work due to a bug in Wine: https://bugs.winehq.org/show_bug.cgi?id=22216 . Use a more recent version of Proton or don't use the console.
+ - Minimizing or maximizing the console window crashes the game.
+
+If you have issues and want to debug Wine, add `WINEDEBUG="+seh,+loaddll"` (or any other debug channel, see https://wiki.winehq.org/Debug_Channels) to the game launch options. Then check the content of `~/steam-945360.log`.
 
 # Mod configuration
 
