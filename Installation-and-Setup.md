@@ -56,7 +56,8 @@ wine-uid=1000
 Adjust the values to match your `$ which mumble` and `$ id -u`. We also recommend setting `no-log-console=true`, because the Wine console tends to be unstable.
 
 ### Known Linux-specific issues
-
+#
+ - The sandbox of the Steam Linux Runtime precents RPC calls, see above.
  - The overlay does not work because the DirectX hooks fail when using the OpenGL-based WinedD3D (we recommend setting `no-directx=true`). DXVK / Vulkan support is being evaluated.
  - In Proton 5.0, printing to the console does not work due to a bug in Wine: https://bugs.winehq.org/show_bug.cgi?id=22216 . Use a more recent version of Proton or don't use the console.
  - Minimizing or maximizing the console window crashes the game.
