@@ -74,6 +74,9 @@ Use the generated file `ProximityConfig.ini` for configuration. The default stat
 ; Mumble executable path
 mumble="C:\Program Files\Mumble\mumble.exe"
 
+; Path to the log file
+log-file-path="ProximityLog.txt"
+
 ; Disable logging to the console
 no-log-console=false
 
@@ -86,20 +89,23 @@ no-overlay=false
 ; Disable the overlay DirectX hooks
 no-directx=false
 
-; Path to the log file
-log-file-path="ProximityLog.txt"
-
 ; Log verbosity
 log-verbosity=3
 
-; Enable directional audio
-directional-audio=false
+; Wine UID
+wine-uid=1000
 
 ; Set ghost voice mode
 ; 0 = Purgatory
 ; 1 = Spectate
 ; 2 = Haunt
 ghost-voice-mode=0
+
+; Enable directional audio
+directional-audio=true
+
+; Imposter Radio Hotkey
+imposter-radio-key=84
 ```
 
 Every configuration optuion can also be set via the command line, using the syntax `--config-option-name=value`.
