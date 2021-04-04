@@ -8,7 +8,7 @@ Development happens on the `dev` branch, beta versions get built from the `beta`
 
 Please note that no decompiled source code of the game is provided, instead, you must decompile your own copy of the game.
 
-Install https://github.com/djkaty/Il2CppInspector/releases/tag/2020.2 (Latest `master` version, compile it yourself). Change `setup.bat` to point to your installation of the CLI Inspector binary, and adjust the paths to your environment. Then run `decompile.bat`.
+Clone and compile https://github.com/djkaty/Il2CppInspector (Latest `master` version). Change `setup.bat` to point to your installation of the CLI Inspector binary, and adjust the paths to your environment. Then run `decompile.bat`.
 
 If `Il2CppInspector` fails to launch, delete everything in `AppData\Local\Temp\.net`.
 
