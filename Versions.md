@@ -1,7 +1,7 @@
 | Game version         | Game channel | Status                        | DLL version                                                                     | GAME_VERSION |
 | -------------------- | ------------ | ----------------------------- | ------------------------------------------------------------------------------- | ------------ |
 | 2021.4.14s           | Release      | :heavy_check_mark: Maintained | [1.0.0.18](https://github.com/StarGate01/AmongUs-Mumble/releases/tag/v1.0.0.18) | `202104140`  |
-| 2021.4.12s           | Release      | ::warning: Outdated           | [1.0.0.17](https://github.com/StarGate01/AmongUs-Mumble/releases/tag/v1.0.0.17) | `202104120`  |
+| 2021.4.12s           | Release      | :warning: Outdated           | [1.0.0.17](https://github.com/StarGate01/AmongUs-Mumble/releases/tag/v1.0.0.17) | `202104120`  |
 | 2021.3.31.3s         | Release      | :warning: Outdated            | [1.0.0.16](https://github.com/StarGate01/AmongUs-Mumble/releases/tag/v1.0.0.16) | `202103313`  |
 | 2021.3.5s            | Release      | :warning: Outdated            | [1.0.0.15](https://github.com/StarGate01/AmongUs-Mumble/releases/tag/v1.0.0.15) | `202103050`  |
 | 2020.12.9s           | Release      | :warning: Outdated            | [1.0.0.13](https://github.com/StarGate01/AmongUs-Mumble/releases/tag/v1.0.0.13) | `202012090`  |
