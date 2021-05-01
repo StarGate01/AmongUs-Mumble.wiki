@@ -18,6 +18,8 @@ You can also change the Steam launch options of Among Us, for example like this:
 
 *Please note that Linux support has a few known problems. See below for details.*
 
+The installer does not work on Linux, so you have to install the mod manually.
+
 Install the Mumble client using your package manager (e.g. `$ sudo apt-get install mumble`) or follow the instructions on https://www.mumble.info/downloads/ .
 
 Install Steam and enable "Steam Play" for all titles (*Steam -> Settings -> Steam Play*). We use Steam Play (Proton 5.0-10) as compatibility layer. Please note that starting with Proton 5.13, the Steam Linux Runtime is enabled. This sandbox prevents any RPC calls to Mumble. To work around this issue (until Valve fixes it), either use Proton 5.0 or use a tool like https://github.com/frostworx/steamtinkerlaunch to disable the SLR.
@@ -51,7 +53,7 @@ Add to the `Libraries->DLL overrides` section:
  - `ucrtbase`
  - `api-ms-win-crt-convert-l1-1-0`
 
-Configure the mod using the `ProximityConfig.ini` file:
+Start the game once and exit it again to generate the initial configiration file. Configure the mod using the `ProximityConfig.ini` file (in the same directory as `Among Us.exe` and `winhttp.dll`, usually `~/.steam/steam/steamapps/common/Among Us/`):
 ```
 no-directx=true
 mumble="/usr/bin/mumble"
