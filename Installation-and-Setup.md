@@ -20,9 +20,9 @@ You can also change the Steam launch options of Among Us, for example like this:
 
 Install the Mumble client using your package manager (e.g. `$ sudo apt-get install mumble`) or follow the instructions on https://www.mumble.info/downloads/ .
 
-Install Steam and enable "Steam Play" for all titles. We use Steam Play (Proton 5.0) as compatibility layer. Please note that starting with Proton 5.13, the Steam Linux Runtime is enabled. This sandbox prevents any RPC calls to Mumble. To work around this issue (until Valve fixes it), either use Proton 5.0 or use a tool like https://github.com/frostworx/steamtinkerlaunch to disable the SLR.
+Install Steam and enable "Steam Play" for all titles (*Steam -> Settings -> Steam Play*). We use Steam Play (Proton 5.0-10) as compatibility layer. Please note that starting with Proton 5.13, the Steam Linux Runtime is enabled. This sandbox prevents any RPC calls to Mumble. To work around this issue (until Valve fixes it), either use Proton 5.0 or use a tool like https://github.com/frostworx/steamtinkerlaunch to disable the SLR.
 
-Then install the game using Steam. Depending on your GPU (Vulkan support), you might have to set these launch options for the game:
+Then install the game using Steam. Depending on your GPU (Vulkan support), you might have to set these launch options (right click on the game entry in your library -> Properties -> General) for the game:
  - `PROTON_NO_ESYNC=1 PROTON_USE_WINED3D=1 %command%`
 
 Install some requirements using your package manager:
@@ -57,7 +57,7 @@ no-directx=true
 mumble="/usr/bin/mumble"
 wine-uid=1000
 ```
-Adjust the values to match your `$ which mumble` and `$ id -u`. We also recommend setting `no-log-console=true`, because the Wine console tends to be unstable.
+Adjust the values to match the output of the commands `$ which mumble` and `$ id -u`. We also recommend setting `no-log-console=true`, because the Wine console tends to be unstable.
 
 ### Known Linux-specific issues
 
