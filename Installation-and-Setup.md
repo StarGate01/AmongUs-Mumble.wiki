@@ -61,6 +61,8 @@ wine-uid=1000
 ```
 Adjust the values to match the output of the commands `$ which mumble` and `$ id -u`. We also recommend setting `no-log-console=true`, because the Wine console tends to be unstable.
 
+To see the log output of the mod without a working console, check the `ProximityLog.txt` file.
+
 ### Known Linux-specific issues
 
  - The sandbox of the Steam Linux Runtime precents RPC calls, see above.
