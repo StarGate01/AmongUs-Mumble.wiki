@@ -1,14 +1,16 @@
 # Installation
 
-Download the latest compatible release from https://github.com/StarGate01/AmongUs-Mumble/releases/ , or build it yourself. Drop the `winhttp.dll` file into the same directory as the `Among Us.exe` program (see [this explanation](https://github.com/StarGate01/AmongUs-Mumble/issues/1#issuecomment-723373278) if you are confused). 
+On Windows, use the [Installer](https://github.com/StarGate01/AmongUs-Mumble/releases/download/v1.0.0.14/AmongUs-Mumble-Installer.exe) to install, update or remove the mod.
+
+Alternatively, download the latest compatible release from https://github.com/StarGate01/AmongUs-Mumble/releases/ , or build it yourself. Drop the `winhttp.dll` file into the same directory as the `Among Us.exe` program (see [this explanation](https://github.com/StarGate01/AmongUs-Mumble/issues/1#issuecomment-723373278) if you are confused). 
 
 ## Windows
 
 Install the Mumble client from https://www.mumble.info/downloads/ . Install the game using Steam.
 
-If you don't have the `Visual C++ Redistributable for Visual Studio 2015` installed, get it from https://www.microsoft.com/en-us/download/details.aspx?id=48145 . Choose the x86 version, even if your PC is 64 bit.
+If you did a manual installation, and you don't have the `Visual C++ Redistributable for Visual Studio 2015` installed, get it from https://www.microsoft.com/en-us/download/details.aspx?id=48145 . Choose the x86 version, even if your PC is 64 bit. The installer tool automatically does this step for you.
 
-If the path Mumble was installed to is not `C:\Program Files\Mumble\mumble.exe` (if you installed the 64 bit version), you have to specify it by editing the configuration file.
+If the path Mumble was installed to is not `C:\Program Files\Mumble\mumble.exe` (if you installed the 64 bit version), you have to specify it by editing the configuration file using an editor or the in-game GUI.
 
 You can also change the Steam launch options of Among Us, for example like this: `--mumble="C:\Program Files (x86)\Mumble\mumble.exe"` if you installed the 32 bit version on a 64 bit system.
 
@@ -110,7 +112,7 @@ directional-audio=true
 imposter-radio-key=84
 ```
 
-Every configuration optuion can also be set via the command line, using the syntax `--config-option-name=value`.
+Every configuration optuion can also be set via the command line, using the syntax `--config-option-name=value`. Alternatively, you can also set these options using the in-game GUI.
 
 # Mumble configuration
 
@@ -128,4 +130,4 @@ In Mumble, the proximity audio options have to be enabled and configured beforeh
 Then run the game and observe the output of the console window (if you run the game in full screen, you might want to tab out or switch to windowed mode). Ensure that the mumble binary path is correct. Mumble should notify when the game connects.
 
 ### Other Notes & Tips:
-- To uninstall, just delete/move `winhttp.dll`.
+- To uninstall, just delete/move `winhttp.dll` or use the installer tool.
