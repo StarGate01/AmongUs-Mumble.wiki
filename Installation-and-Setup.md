@@ -4,7 +4,7 @@ Download the latest compatible release from https://github.com/StarGate01/AmongU
 
 ## Windows
 
-Install the game using Steam.
+Install the Mumble client from https://www.mumble.info/downloads/ . Install the game using Steam.
 
 If you don't have the `Visual C++ Redistributable for Visual Studio 2015` installed, get it from https://www.microsoft.com/en-us/download/details.aspx?id=48145 . Choose the x86 version, even if your PC is 64 bit.
 
@@ -14,7 +14,9 @@ You can also change the Steam launch options of Among Us, for example like this:
 
 ## Linux
 
-*Please note that Linux support is still in development, and some features might be missing. Progress is tracked [here](https://github.com/StarGate01/AmongUs-Mumble/issues/4).*
+*Please note that Linux support has a few known problems. See below for details.*
+
+Install the Mumble client using your package manager (e.g. `$ sudo apt-get install mumble`) or follow the instructions on https://www.mumble.info/downloads/ .
 
 Install Steam and enable "Steam Play" for all titles. We use Steam Play (Proton 5.0) as compatibility layer. Please note that starting with Proton 5.13, the Steam Linux Runtime is enabled. This sandbox prevents any RPC calls to Mumble. To work around this issue (until Valve fixes it), either use Proton 5.0 or use a tool like https://github.com/frostworx/steamtinkerlaunch to disable the SLR.
 
